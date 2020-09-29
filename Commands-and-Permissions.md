@@ -3,5 +3,13 @@ BetterPortals has a small number of commands, used for creating and removing por
 
 - /bp help - displays a page with a list of all commands
 - /bp reload - reloads the plugin, applying any changes in the config file
+- /bp remove [remove destination] - Removes the nearest portal to the player. Setting remove destination to true will also remove any portals coming back to the portal removed
 
 For use of /bp wand, /bp origin, /bp destination and /bp link, see Creating Custom Portals (under construction)
+
+# Permissions
+- betterportals.reload - Allows you to use /bp reload
+- betterportals.wand - Allows you to get and use the wand with /bp wand
+- betterportals.select - Gives you access to /bp origin/destination
+- betterportals.link - Gives you access to /bp link
+- betterportals.remove - Gives you access to /bp remove
