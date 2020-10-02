@@ -1,4 +1,5 @@
 Installing BetterPortals is easy, just drag and drop the JAR file into the plugins directory of your server.
+
 The plugin works on Spigot, Paper, Tuinity and Yatopia versions 1.12.2 to 1.16.3. It is *possible* that other versions may also work, but unlikely. Because of the large amounts of the NMS code in the plugin, some other forks of Spigot might not work correctly.
 
 ## Warning about existing portals
