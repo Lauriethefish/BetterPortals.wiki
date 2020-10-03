@@ -1,4 +1,5 @@
 In this page, you'll see more detailed descriptions of what each item in the config file does, and how/why to change it.
+To test changes to the config without restarting the server, just run ``/bp reload`` (some changes may require a relog)
 
 ## Portal Effect Size
 ``portalEffectSizeXZ`` specifies the radius on the X and Z that blocks on the other side of the portal will be copied in.
@@ -31,9 +32,11 @@ Above is the default world connections. There are 2 items in the list, one conne
 
 The coordinate rescaling factor is what the X and Z of coordinates are multiplied by when spawning portals between dimensions. So from the nether to the overworld, coordinates are multiplied by 8, and from the overworld to the nether, coordinates are divided by 8.
 
+The min/max Y specifies the area that portals can spawn in (this stops portals spawning above the nether roof in the nether.)
+
 Here's an example of the world connections that have been edited to add a second nether and overworld:
 
-**You must make sure that you don't duplicate any numbers for each list item. Each number MUST be unique**
+**You must make sure that you don't duplicate any numbers for each list item. Each number MUST be unique.**
 ```
 worldConnections:
    '0':
