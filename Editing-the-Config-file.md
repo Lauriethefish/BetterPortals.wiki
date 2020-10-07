@@ -64,8 +64,14 @@ worldConnections:
     maxSpawnY: 250
     coordinateRescalingFactor: 8.0
 ```
+
 ## Other Options
 Most of these are self explanatory, but I'll explain them anyway
+
+``disabledWorlds`` are worlds where the plugin will not intervene with portals at all, and will fall back to the vanilla logic
+
+``waitTimeAfterSwitchingWorlds`` controls how many ticks the plugin will wait before rendering portals after switching worlds.
+You can set this to 0 if you wish.
 
 ``maxPortalSize`` specifies the maximum size that a lit portal can be. (Any portals larger than this that are lit won't get activated)
 
