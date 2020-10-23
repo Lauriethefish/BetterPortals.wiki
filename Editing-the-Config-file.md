@@ -64,6 +64,11 @@ worldConnections:
     maxSpawnY: 250
     coordinateRescalingFactor: 8.0
 ```
+## Chat Messages
+Here you can change all of the messages and errors that the plugin sends, as well as its prefix in chat.
+Error messages automatically have their color changed to red, no need to do this yourself.
+
+**Use the ``&`` symbol to select colors.**
 
 ## Other Options
 Most of these are self explanatory, but I'll explain them anyway
@@ -88,4 +93,8 @@ You can set this to 0 if you wish.
 ``portalActivationDistance`` controls how close a player has to be to a portal for it to show the blocks and entities on the other side.
 
 ``portalBlockUpdateInterval`` specifies how often the portal will check for the blocks around it and send them to another thread for processing.
+
+``unsafeMode`` enables more of the plugins processing to happen on another thread (specifically getting the states of all the blocks around the portal). This is currently not recommended for most users as it hasn't been tested enough.
+
+``portalWandName`` sets the name of the wand given to players with /bp wand. (NOTE: The name of existing wands will not be changed)
 
