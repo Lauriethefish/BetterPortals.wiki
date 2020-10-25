@@ -12,4 +12,6 @@ For use of /bp wand, /bp origin, /bp destination and /bp link, see [[Creating Cu
 - betterportals.wand - Allows you to get and use the wand with /bp wand
 - betterportals.select - Gives you access to /bp origin/destination
 - betterportals.link - Gives you access to /bp link
-- betterportals.remove - Gives you access to /bp remove
+- betterportals.remove - Gives you access to /bp remove to remove custom portals that you created.
+- betterportals.remove.others - Allows you to remove nether portals and custom portals you didn't create.
+- betterportals.see - Allows people to see through portals (default everyone).
