@@ -1,5 +1,7 @@
 This guide will show you how to set up the plugin to create cross-server portals
 
+WARNING: Cross-server portals are still somewhat unstable and you may experience issues. Proceed with caution.
+
 # Configuring Bungeecord
 
 You must have a bungeecord network with at least 2 servers set up for this to work.
