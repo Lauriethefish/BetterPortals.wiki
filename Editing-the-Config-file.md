@@ -70,6 +70,12 @@ Error messages automatically have their color changed to red, no need to do this
 
 **Use the ``&`` symbol to select colors.**
 
+## Dimension Blend
+This creates a cool effect of the nether "glitching" into the overworld around a portal when you light it. [Here's an example](https://cdn.discordapp.com/attachments/758371786706124835/786265193847848970/2020-12-09_16.16.33.png)
+
+To turn it on, just set ``enable`` to ``true``.
+You can increase/decrease the ``fallOffRate`` to make the area of copied blocks smaller/bigger.
+
 ## Other Options
 Most of these are self explanatory, but I'll explain them anyway
 
