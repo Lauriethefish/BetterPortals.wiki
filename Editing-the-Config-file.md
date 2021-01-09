@@ -102,7 +102,5 @@ You can set this to 0 if you wish.
 
 ``portalBlockUpdateInterval`` specifies how often the portal will check for the blocks around it and send them to another thread for processing.
 
-``unsafeMode`` enables more of the plugins processing to happen on another thread (specifically getting the states of all the blocks around the portal). This is currently not recommended for most users as it hasn't been tested enough.
-
 ``portalWandName`` sets the name of the wand given to players with /bp wand. (NOTE: The name of existing wands will not be changed)
 
