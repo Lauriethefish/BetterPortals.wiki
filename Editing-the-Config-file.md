@@ -84,6 +84,8 @@ Most of these are self explanatory, but I'll explain them anyway
 ``waitTimeAfterSwitchingWorlds`` controls how many ticks the plugin will wait before rendering portals after switching worlds.
 You can set this to 0 if you wish.
 
+``teleportCooldown`` controls after how many ticks after teleporting through a portal a player can go back or through another portal.
+
 ``maxPortalSize`` specifies the maximum size that a lit portal can be. (Any portals larger than this that are lit won't get activated)
 
 ``portalCollisionBox`` is a technical parameter used by the plugin to specify where blocks are rendered. I don't recommend editing this unless you know what you're doing.
