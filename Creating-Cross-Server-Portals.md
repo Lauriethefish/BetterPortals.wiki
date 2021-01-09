@@ -27,6 +27,9 @@ For each server that you need to be the origin *or* the destination server for a
 
 # Adding Cross-Server Portals
 
+NOTE: Before you create a cross-server portal, *make sure that the origin and destination servers are on the same game version*.
+Otherwise you will have issues.
+
 (This is a little rough round the edges for now - the destination position must be chosen with coordinates)
 1. Select the origin position of your portal on the origin server. (using the portal wand and then ``/bp origin``)
 2. Find the coordinates of the *centre block* of the destination frame on the destination server.
