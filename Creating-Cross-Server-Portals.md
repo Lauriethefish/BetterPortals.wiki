@@ -1,6 +1,6 @@
 This guide will show you how to set up the plugin to create cross-server portals
 
-WARNING: Cross-server portals are still somewhat unstable and you may experience issues. Proceed with caution.
+WARNING: Cross-server portals are still a new feature and you may experience issues. Proceed with caution.
 
 # Configuring Bungeecord
 
@@ -33,9 +33,10 @@ NOTE: Before you create a cross-server portal, *make sure that the origin and de
 Otherwise you will have issues.
 
 (This is a little rough round the edges for now - the destination position must be chosen with coordinates)
-1. Select the origin position of your portal on the origin server. (using the portal wand and then ``/bp origin``)
-2. Find the coordinates of the *centre block* of the destination frame on the destination server.
-3. Use F3 mode to find whether the destination portal is facing NORTH, SOUTH, EAST, WEST, UP or DOWN. (direction facing out of the portal window, not along the portals window)
-2. Run ``/bp linkexternal`` \<destX\> \<destY\> \<destZ\> \<destServerName\> \<destWorldName\> \<direction from above\>``
+1. Go to the destination server of the portal, select the portal with the portal wand, and run /bp destination. This will put the coordinates and direction in chat
+2. Go back to the origin server, select the origin portal with the wand and run /bp origin.
+2. Run ``/bp linkexternal <destX> <destY> <destZ> <destServerName> <destWorldName> <direction>`` (most of these parameters are printed out by /bp destination from above, but the server name you must enter yourself)
 
 You've now created a cross-server portal :)
+
+To make a 2-way portal, you must create the other direction manually.
