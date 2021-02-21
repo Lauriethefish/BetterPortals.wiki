@@ -12,6 +12,8 @@ You should be cautious when editing these values, not just because of server lag
 The ``worldConnections`` section of the config specifies which worlds are connected by portals.
 By default, this links ``world`` and ``world_nether``.
 
+You will need to change this if you want nether portals in a multiverse dimension, or you have changed the default world name from `world` to something else.
+
 You can also change the scaling between the nether and the overworld to your liking. For instance, instead of 1 nether block = 8 in the overworld, you could make it 1 -> 4.
 ```
 worldConnections:
@@ -64,9 +66,13 @@ worldConnections:
     maxSpawnY: 250
     coordinateRescalingFactor: 8.0
 ```
+
 ## Chat Messages
 Here you can change all of the messages and errors that the plugin sends, as well as its prefix in chat.
 Error messages automatically have their color changed to red, no need to do this yourself.
+
+Some of these are warning messages that are displayed in-game, such as walking into vanilla nether portals or attempting to light a portal in an unlinked world.
+You can turn these off by removing all of the text inside the quotes
 
 **Use the ``&`` symbol to select colors.**
 
@@ -80,11 +86,6 @@ You can increase/decrease the ``fallOffRate`` to make the area of copied blocks 
 Most of these are self explanatory, but I'll explain them anyway
 
 ``disabledWorlds`` are worlds where the plugin will not intervene with portals at all, and will fall back to the vanilla logic
-
-``waitTimeAfterSwitchingWorlds`` controls how many ticks the plugin will wait before rendering portals after switching worlds.
-You can set this to 0 if you wish.
-
-``teleportCooldown`` controls after how many ticks after teleporting through a portal a player can go back or through another portal.
 
 ``maxPortalSize`` specifies the maximum size that a lit portal can be. (Any portals larger than this that are lit won't get activated)
 
@@ -103,4 +104,3 @@ You can set this to 0 if you wish.
 ``portalBlockUpdateInterval`` specifies how often the portal will check for the blocks around it and send them to another thread for processing.
 
 ``portalWandName`` sets the name of the wand given to players with /bp wand. (NOTE: The name of existing wands will not be changed)
-
