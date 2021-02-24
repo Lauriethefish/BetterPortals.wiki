@@ -25,6 +25,8 @@ For use of `/bp linkexternal`, see [[Creating Cross Server Portals]]
 # Portal Specific Permissions
 It is possible to configure specific permissions for nether portals in particular worlds, or particular custom portals.
 Portal specific permissions are given to all players by default, but you can manually negate them to disallow certain players from using or viewing through a portal.
+To use *any* portals, players must have `betterportals.use`.
+To see through *any* portals, players must have `betterportals.see`.
 
 **Permissions are as below:**
 - `betterportals.use.nether.originWorldName` - Allows you to teleport through nether portals that go from `originWorldName` to somewhere else. (default to everyone for each world)
