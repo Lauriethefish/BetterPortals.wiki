@@ -15,7 +15,7 @@ By default, this links ``world`` and ``world_nether``.
 You will need to change this if you want nether portals in a multiverse dimension, or you have changed the default world name from `world` to something else.
 
 You can also change the scaling between the nether and the overworld to your liking. For instance, instead of 1 nether block = 8 in the overworld, you could make it 1 -> 4.
-```
+```yml
 worldConnections:
   '0':
     originWorld: 'world'
@@ -39,7 +39,7 @@ The min/max Y specifies the area that portals can spawn in (this stops portals s
 Here's an example of the world connections that have been edited to add a second nether and overworld:
 
 **You must make sure that you don't duplicate any numbers for each list item. Each number MUST be unique.**
-```
+```yml
 worldConnections:
    '0':
     originWorld: 'world'
