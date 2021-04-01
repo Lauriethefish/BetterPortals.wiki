@@ -1,5 +1,3 @@
-# API Usage and Examples
-
 # Including the API
 
 Here's how to add the BetterPortals API to a gradle project:
