@@ -29,8 +29,9 @@ For each server that you need to be the origin *or* the destination server for a
 4. Change ``enableProxy`` to ``true``.
 5. Change ``proxyAddress`` to `127.0.0.1`.
 6. Change ``proxyPort`` to the correct port if you changed yours.
-7. Put your key from earlier into the ``key`` box.
-8. Type ``/bp reload`` in the console, and it should connect successfully.
+7. Change `serverName` to the name of this server in the bungeecord config.
+8. Put your key from earlier into the ``key`` box.
+9. Type ``/bp reload`` in the console, and it should connect successfully.
 
 # Adding Cross-Server Portals
 
