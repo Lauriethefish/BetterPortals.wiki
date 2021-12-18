@@ -1,6 +1,11 @@
 This guide will show you how to set up the plugin to create cross-server portals
 
-WARNING: Cross-server portals are still a new-ish feature and you may experience issues. Proceed with caution.
+# Security Notice (Please Read)
+Due to a security hole in BP's encryption code, you should **NEVER** expose the BetterPortals port to the wider internet, as this can easily lead to a man-in-the-middle attack.
+
+**Make sure that the BP port (default `25510`) is only accessible on the same machine.**
+
+This should be done by setting `bindAddress` to `127.0.0.1` as outlined in step 5, but you can also use UFW or another firewall to disallow the port.
 
 # Configuring Bungeecord
 
@@ -10,7 +15,7 @@ You must have a bungeecord network with at least 2 servers set up for this to wo
 2. Run the server, then shut it down.
 3. Go to the ``plugins/BetterPortals`` and edit ``config.yml``.
 4. Change the ``serverPort`` to a port of your choosing, or leave it as it is. This port MUST be open for the bungeecord servers to access.
-5. If your lobby servers are *on the same machine* and not in a pterodactyl container, feel free to change ``bindAddress`` to ``127.0.0.1``.
+5. **Set `bindAddress` to `127.0.0.1`** NOT DOING THIS MAKES YOU VULNERABLE TO THE EXPLOIT OUTLINED ABOVE
 6. Copy the text inside the quotes next to ``key`` and paste it somewhere for the next step.
 7. Save and restart the server.
 
@@ -22,7 +27,7 @@ For each server that you need to be the origin *or* the destination server for a
 2. Start/Restart the server.
 3. Open ``config.yml`` and head down to the ``proxy`` section.
 4. Change ``enableProxy`` to ``true``.
-5. Change ``proxyAddress`` to the address of your proxy server. If this is on the same machine, put in ``127.0.0.1``, if in a pterodactyl container, use the external IP of your server.
+5. Change ``proxyAddress`` to `127.0.0.1`.
 6. Change ``proxyPort`` to the correct port if you changed yours.
 7. Put your key from earlier into the ``key`` box.
 8. Type ``/bp reload`` in the console, and it should connect successfully.
